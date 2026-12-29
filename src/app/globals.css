@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --bg-base: #0f172a;
+  --bg-panel: #162033;
+  --ink: #090d16;
+  --acid: #a3e635;
+  --amber: #facc15;
+  --danger: #ef4444;
+  --cyan: #38bdf8;
+  --paper: #f8fafc;
+}
+
+html,
+body {
+  background-color: var(--bg-base);
+  color: var(--paper);
+  font-family:
+    "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Yu Gothic",
+    "Meiryo", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  min-height: 100%;
+}
+
+.font-mono-tech {
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+}
+
+.bg-comic-grid {
+  background-color: #0f172a;
+  background-image:
+    radial-gradient(rgba(163, 230, 53, 0.14) 1.25px, transparent 1.25px),
+    radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position:
+    0 0,
+    14px 14px;
+}
+
+.sticker-card {
+  border: 3px solid #090d16;
+  box-shadow: 5px 5px 0 #090d16;
+}
+
+.sticker-card-light {
+  border: 3px solid #090d16;
+  box-shadow:
+    0 0 0 2px #f8fafc,
+    6px 6px 0 #090d16;
+}
+
+.sticker-btn {
+  border: 3px solid #090d16;
+  box-shadow: 4px 4px 0 #090d16;
+  transition:
+    transform 100ms ease,
+    box-shadow 100ms ease,
+    background-color 120ms ease;
+}
+
+.sticker-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 #090d16;
+}
+
+.sticker-btn:active:not(:disabled) {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0 #090d16;
+}
+
+.sticker-badge {
+  border: 2px solid #090d16;
+  box-shadow: 2px 2px 0 #090d16;
+}
+
+.hazard-stripe {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #ef4444,
+    #ef4444 12px,
+    #111827 12px,
+    #111827 24px
+  );
+}
